@@ -19,6 +19,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+      Gate::define('viewApiDocs', fn ($user = null) => true);
+
     }
 }
