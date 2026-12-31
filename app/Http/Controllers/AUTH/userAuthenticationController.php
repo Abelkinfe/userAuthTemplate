@@ -19,10 +19,10 @@ use Illuminate\Http\Request;
 class userAuthenticationController extends Controller
 {
 
-    public function me(Request $request): UserResource
-{
-    return new UserResource($request->user());
-}
+//     public function me(Request $request): UserResource
+// {
+//     return new UserResource($request->user());
+// }
 
     
     public function Register(RegisterRequest $request)
