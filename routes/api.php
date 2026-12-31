@@ -4,9 +4,9 @@ use App\Http\Controllers\AUTH\userAuthenticationController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/user', function (Request $request) {
-    return $request->user();
-})->middleware('auth:sanctum');
+// Route::get('/user', function (Request $request) {
+//     return $request->user();
+// })->middleware('auth:sanctum');
 
 Route::post('/register', [userAuthenticationController::class, 'Register']);
 Route::post('/login', [userAuthenticationController::class, 'Login']);
