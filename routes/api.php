@@ -13,7 +13,7 @@ Route::post('/login', [userAuthenticationController::class, 'Login']);
 Route::post('/forgetPassword', [userAuthenticationController::class, 'ForgetPassword']);
  Route::post('/resetPassword', [userAuthenticationController::class, 'ResetPassword']);
 Route::middleware('auth:sanctum')->group(function () {
-    Route::get('/me', fn (Request $request) => new UserResource($request->user()));
+    // Route::get('/me', fn (Request $request) => new UserResource($request->user()));
     Route::post('/logout', [userAuthenticationController::class, 'Logout']);
    
 });
